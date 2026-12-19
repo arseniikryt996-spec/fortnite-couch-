@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: fortnite-coach-api
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/status
+    envVars:
+      - key: AI_PROVIDER
+        value: gemini
+      - key: GEMINI_MODEL
+        value: gemini-3.8-flash
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: APP_ACCESS_TOKEN
+        sync: false
